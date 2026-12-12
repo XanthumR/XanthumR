@@ -7,19 +7,34 @@
 ```text
 > PLAYER ......... Rıdvan Barış Özden
 > ALIAS .......... XanthumR
-> CLASS .......... Developer
-> MAIN WEAPONS ... Java · Python · JavaScript
-> CURRENT QUEST .. Leveling up, one repo at a time
+> CLASS .......... Game & Engine Developer
+> MAIN WEAPONS ... C++ · Java · Python · JavaScript
+> CURRENT QUEST .. Building Voxtaria, a voxel city-builder
 > ACHIEVEMENT .... Pull Shark
 ```
 
 <img src="./assets/h-skills.svg" alt="Inventory" width="100%">
 
 <p align="center">
-  <img src="./assets/inventory.svg" alt="Java, Python, JavaScript, Android, Git, Algorithms" width="100%">
+  <img src="./assets/inventory.svg" alt="C++, Java, Python, JavaScript, OpenGL, Vulkan, Android, Git" width="100%">
 </p>
 
 <img src="./assets/h-quests.svg" alt="Quest Log" width="100%">
+
+<p align="center">
+  <a href="https://github.com/XanthumR/VoxelGameEngine"><img src="./assets/q-voxtaria.svg" alt="Main quest: Voxtaria, a Victorian city-builder on a custom C++ voxel engine" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/XanthumR/VoxelGameEngine"><img src="https://raw.githubusercontent.com/XanthumR/VoxelGameEngine/master/docs/screenshots/old-world-sunset.jpg" alt="Voxtaria: an island of the Old World at sunset" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/XanthumR/VoxelGameEngine"><img src="https://raw.githubusercontent.com/XanthumR/VoxelGameEngine/master/docs/screenshots/night.jpg" alt="Voxtaria: the town at night" width="32%"></a>
+  <a href="https://github.com/XanthumR/VoxelGameEngine"><img src="https://raw.githubusercontent.com/XanthumR/VoxelGameEngine/master/docs/screenshots/sea-battle.jpg" alt="Voxtaria: a sea battle" width="32%"></a>
+  <a href="https://github.com/XanthumR/VoxelGameEngine"><img src="https://raw.githubusercontent.com/XanthumR/VoxelGameEngine/master/docs/screenshots/marketplace.jpg" alt="Voxtaria: the marketplace" width="32%"></a>
+</p>
+
+<h3 align="center">SIDE QUESTS</h3>
 
 <p align="center">
   <a href="https://github.com/XanthumR/Roxid"><img src="./assets/q-roxid.svg" alt="Roxid" width="49%"></a>
